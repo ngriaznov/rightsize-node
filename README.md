@@ -173,7 +173,7 @@ backend-specific rather than behavioral divergences:
   on Windows) - the binary lands last, so a crashed install is detected and
   repaired, never half-trusted. A cross-process file lock keeps parallel
   processes from racing. rightsize's version is the version of the msb
-  release it pins: rightsize 0.8.4 runs msb 0.8.4.
+  release it pins: rightsize 0.8.5 runs msb 0.8.5.
 - **Attached-mode supervision.** Each container is a held child process
   supervising its microVM; the image's ENTRYPOINT runs exactly as it would
   under Docker.
