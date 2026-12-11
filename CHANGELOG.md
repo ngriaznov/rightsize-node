@@ -5,6 +5,10 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+Nothing yet.
+
+## [0.8.5] - 2026-12-11
+
 ### Changed
 
 - **The pinned msb is now 0.8.5** (was 0.8.4), so this release is 0.8.5. The msb commands,
